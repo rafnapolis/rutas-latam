@@ -1,0 +1,86 @@
+[
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Temuco",
+    "tipo": "micro",
+    "operador": "Vía Bariloche / Andesmar (conexión regional)",
+    "salida": "15/01 18:30",
+    "llegada_estimada": "16/01 16:00",
+    "conexiones": "Transbordo en Neuquén y cruce por Paso Pino Hachado (sujeto a aduana)",
+    "servicio": "Cama Ejecutivo",
+    "moneda": "ARS",
+    "precio_unitario": 145000
+  },
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Temuco",
+    "tipo": "micro",
+    "operador": "Cóndor Estrella / Igi Llaima (combinado)",
+    "salida": "15/01 14:00",
+    "llegada_estimada": "16/01 13:30",
+    "conexiones": "Transbordo en Neuquén y Zapala; paso fronterizo",
+    "servicio": "Semicama",
+    "moneda": "ARS",
+    "precio_unitario": 118000
+  },
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Valdivia",
+    "tipo": "micro",
+    "operador": "Vía Bariloche / TurBus (combinado)",
+    "salida": "15/01 16:00",
+    "llegada_estimada": "16/01 19:30",
+    "conexiones": "Transbordo en San Carlos de Bariloche y cruce por Paso Cardenal Samoré",
+    "servicio": "Salón Cama",
+    "moneda": "ARS",
+    "precio_unitario": 172000
+  },
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Temuco",
+    "tipo": "vuelo",
+    "operador": "Aerolíneas Argentinas + LATAM Airlines",
+    "salida": "15/01 19:20",
+    "llegada_estimada": "16/01 15:24",
+    "conexiones": "Escala en Buenos Aires (AEP/EZE) y conexión en Santiago de Chile (SCL)",
+    "servicio": "Economy",
+    "moneda": "ARS",
+    "precio_unitario": 650810
+  },
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Valdivia",
+    "tipo": "vuelo",
+    "operador": "Aerolíneas Argentinas + LATAM Airlines",
+    "salida": "15/01 19:20",
+    "llegada_estimada": "17/01 11:45",
+    "conexiones": "Escala en Buenos Aires (EZE) y conexión en Santiago de Chile (SCL)",
+    "servicio": "Economy",
+    "moneda": "ARS",
+    "precio_unitario": 1068003
+  },
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Santiago de Chile",
+    "tipo": "vuelo",
+    "operador": "Aerolíneas Argentinas + Sky Airline",
+    "salida": "15/01 09:00",
+    "llegada_estimada": "15/01 18:15",
+    "conexiones": "Escala en Aeroparque (AEP) y vuelo directo a SCL",
+    "servicio": "Economy",
+    "moneda": "ARS",
+    "precio_unitario": 490000
+  },
+  {
+    "origen": "Bahía Blanca",
+    "destino": "Lima",
+    "tipo": "vuelo",
+    "operador": "Aerolíneas Argentinas + LATAM Airlines",
+    "salida": "15/01 14:20",
+    "llegada_estimada": "16/01 10:02",
+    "conexiones": "Escala en Buenos Aires (AEP) y conexión en Santiago (SCL) / Lima (LIM)",
+    "servicio": "Economy",
+    "moneda": "ARS",
+    "precio_unitario": 890000
+  }
+]
